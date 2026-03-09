@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÖZSE Jewelry - Mücevher Dükkanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>✨ ÖZSE Jewelry ✨</h1>
+            <nav>
+                <button class="nav-btn" onclick="filterProducts('all')">Tümü</button>
+                <button class="nav-btn" onclick="filterProducts('bileklik')">Bileklik</button>
+                <button class="nav-btn" onclick="filterProducts('kolye')">Kolye</button>
+                <button class="nav-btn" onclick="filterProducts('yuzuk')">Yüzük</button>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 Sepet (<span id="cartCount">0</span>)
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="products" class="products-grid">
+                <!-- Ürünler buraya yüklenecek -->
+            </section>
+        </div>
+    </main>
+
+    <aside id="cart-panel" class="cart-panel">
+        <h2>Sepetim</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-total">
+            <strong>Toplam: <span id="cartTotal">0₺</span></strong>
+        </div>
+        <a id="whatsappBtn" href="" target="_blank" class="whatsapp-btn">
+            📱 WhatsApp ile Sipariş Ver
+        </a>
+        <button onclick="toggleCart()" class="close-btn">Kapat</button>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 ÖZSE Jewelry - Tüm Hakları Saklıdır</p>
+        <p>WhatsApp: <strong>+90 501 5438861</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
